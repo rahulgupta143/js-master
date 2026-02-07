@@ -1,0 +1,32 @@
+[
+  {
+    "question": "Which of these is a JavaScript framework?",
+    "options": ["Django", "React", "Laravel", "Flask"],
+    "answer": "React"
+  },
+  {
+    "question": "What is the output of typeof null?",
+    "options": ["null", "undefined", "object", "number"],
+    "answer": "object"
+  },
+  {
+    "question": "Which keyword is used to declare a constant variable?",
+    "options": ["let", "var", "const", "function"],
+    "answer": "const"
+  },
+  {
+    "question": "Which method is used to add an element at the end of an array?",
+    "options": ["push", "pop", "shift", "unshift"],
+    "answer": "push"
+  },
+  {
+    "question": "Which function runs immediately after declaration?",
+    "options": [
+      "IIFE",
+      "Arrow function",
+      "Normal function",
+      "Callback function"
+    ],
+    "answer": "IIFE"
+  }
+]

@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JavaScript Full Textbook</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>📘 JavaScript Full Textbook</h1>
+      <p>Basic to Advanced • Notes, Examples & Practice</p>
+      <nav>
+        <a href="index.html">Textbook</a> |
+        <a href="interview.html">Interview</a> |
+        <a href="mcqs.html">MCQs</a> | 
+        <a href="game.html">Games</a> 
+      </nav>
+    </header>
+
+    <div class="container">
+      <!-- 1. History -->
+      <div class="chapter">
+        <button class="chapter-title">📜 1. History of JavaScript</button>
+        <div class="chapter-content">
+          <p>
+            JavaScript ka janm 1995 me Brendan Eich ne sirf 10 din me kiya tha.
+            Pehle websites sirf static hoti thi (HTML + CSS). JavaScript aane ke
+            baad websites interactive aur dynamic ho gayi. Naam "JavaScript"
+            marketing ke liye rakha gaya; iska Java se direct connection nahi.
+          </p>
+          <pre><code>alert("Hello World");
+console.log("JavaScript Started");
+document.write("JS is powerful");</code></pre>
+        </div>
+      </div>
+
+      <!-- 2. JavaScript Kya Hai -->
+      <div class="chapter">
+        <button class="chapter-title">🟡 2. JavaScript Kya Hai?</button>
+        <div class="chapter-content">
+          <p>
+            JavaScript ek interpreted, high-level, dynamic programming language
+            hai. Browser aur server dono par chalti hai (Node.js). JS se hum
+            interactive websites, games, apps, aur server APIs bana sakte hain.
+          </p>
+          <pre><code>console.log("Welcome Rahul");
+document.write("JS can make interactive websites");
+alert("JS is fun");</code></pre>
+        </div>
+      </div>
+
+      <!-- 3. Variables -->
+      <div class="chapter">
+        <button class="chapter-title">🧠 3. Variables</button>
+        <div class="chapter-content">
+          <p>
+            Variables memory me data store karne ke containers hote hain. JS me
+            teen types: var, let, const.
+          </p>
+          <pre><code>var x = 10;       // purana, flexible
+let age = 22;       // modern, block scoped
+age = 23;
+const country = "India"; // fixed value</code></pre>
+        </div>
+      </div>
+
+      <!-- 4. Data Types -->
+      <div class="chapter">
+        <button class="chapter-title">🧩 4. Data Types</button>
+        <div class="chapter-content">
+          <p>
+            JS me data types do type ke hote hain: Primitive aur
+            Non-Primitive.<br />
+            Primitive: String, Number, Boolean, Undefined, Null.<br />
+            Non-Primitive: Array, Object.
+          </p>
+          <pre><code>// Primitive
+let name = "Rahul";
+let marks = 90;
+let isPass = true;
+let x;
+let y = null;
+
+// Non-Primitive
+let arr = [1,2,3];
+let user = { name: "Rahul", age: 22 };</code></pre>
+        </div>
+      </div>
+
+      <!-- 5. Operators -->
+      <div class="chapter">
+        <button class="chapter-title">➗ 5. Operators</button>
+        <div class="chapter-content">
+          <p>
+            Operators values ke beech operations karte hain. Types: Arithmetic,
+            Comparison, Logical.
+          </p>
+          <pre><code>let a = 10, b = 5;
+
+// Arithmetic
+console.log(a + b);
+console.log(a - b);
+console.log(a * b);
+console.log(a / b);
+
+// Comparison
+console.log(a == "10");  // true
+console.log(a === "10"); // false
+
+// Logical
+console.log(a > 5 && b < 10);
+console.log(a > 5 || b < 5);
+console.log(!true);</code></pre>
+        </div>
+      </div>
+
+      <!-- 6. Conditions -->
+      <div class="chapter">
+        <button class="chapter-title">🧭 6. Conditions</button>
+        <div class="chapter-content">
+          <p>
+            Conditions decision making ke liye use hote hain. <code>if</code>,
+            <code>else if</code>, <code>else</code> commonly use hote hain.
+          </p>
+          <pre><code>let age = 18;
+if(age >= 18){ console.log("Adult"); }
+else{ console.log("Minor"); }
+
+let marks = 75;
+if(marks > 90){ console.log("Grade A"); }
+else if(marks > 60){ console.log("Grade B"); }
+else{ console.log("Fail"); }</code></pre>
+        </div>
+      </div>
+
+      <!-- 7. Loops -->
+      <div class="chapter">
+        <button class="chapter-title">🔁 7. Loops</button>
+        <div class="chapter-content">
+          <p>
+            Loops repeatable code ke liye use hote hain. Common loops:
+            <code>for</code>, <code>while</code>, <code>do-while</code>.
+          </p>
+          <pre><code>for(let i=1;i<=5;i++){ console.log(i); }
+
+let i=1;
+while(i<=5){ console.log(i); i++; }
+
+let j=1;
+do{ console.log(j); j++; }while(j<=3);</code></pre>
+        </div>
+      </div>
+
+      <!-- 8. Functions -->
+      <div class="chapter">
+        <button class="chapter-title">🧰 8. Functions</button>
+        <div class="chapter-content">
+          <p>
+            Functions reusable code blocks hote hain. Normal aur arrow functions
+            commonly use hote hain.
+          </p>
+          <pre><code>function add(a,b){ return a+b; }
+const multiply = (a,b)=>a*b;
+
+function greet(name){ console.log("Hello " + name); }
+greet("Rahul");</code></pre>
+        </div>
+      </div>
+
+      <!-- 9. Arrays -->
+      <div class="chapter">
+        <button class="chapter-title">📚 9. Arrays</button>
+        <div class="chapter-content">
+          <p>
+            Arrays multiple values store karte hain. JS arrays me push, pop,
+            map, filter, reduce jaise methods hote hain.
+          </p>
+          <pre><code>let fruits = ["apple","banana","mango"];
+fruits.push("orange");
+fruits.pop();
+console.log(fruits.length);</code></pre>
+        </div>
+      </div>
+
+      <!-- 10. Objects -->
+      <div class="chapter">
+        <button class="chapter-title">🏗️ 10. Objects</button>
+        <div class="chapter-content">
+          <p>
+            Objects real-world data ko represent karte hain. Key-value pair ke
+            form me store hota hai.
+          </p>
+          <pre><code>let user = { name: "Rahul", age: 22, city: "Mumbai" };
+console.log(user.name);
+console.log(user["age"]);</code></pre>
+        </div>
+      </div>
+
+      <!-- 11. Array Methods -->
+      <div class="chapter">
+        <button class="chapter-title">⚙️ 11. Array Methods</button>
+        <div class="chapter-content">
+          <p>
+            Array ke elements manipulate karne ke liye JS me useful methods hote
+            hain: map, filter, reduce.
+          </p>
+          <pre><code>let nums = [1,2,3,4];
+let doubled = nums.map(n=>n*2);
+let evens = nums.filter(n=>n%2===0);
+let sum = nums.reduce((a,b)=>a+b);
+console.log(doubled, evens, sum);</code></pre>
+        </div>
+      </div>
+
+      <!-- 12. Scope -->
+      <div class="chapter">
+        <button class="chapter-title">🧠 12. Scope</button>
+        <div class="chapter-content">
+          <p>
+            Variables ki visibility ko scope kehte hain. JS me Global aur Local
+            scope hote hain.
+          </p>
+          <pre><code>let x = 10; // global
+function test(){
+  let y = 20; // local
+  console.log(x); // access global
+}
+test();
+console.log(typeof y); // undefined</code></pre>
+        </div>
+      </div>
+
+      <!-- 13. Hoisting -->
+      <div class="chapter">
+        <button class="chapter-title">⬆️ 13. Hoisting</button>
+        <div class="chapter-content">
+          <p>
+            JS me variable aur function declarations memory me upar ho jati
+            hain. Let aur const use se pehle error denge.
+          </p>
+          <pre><code>console.log(a); // undefined
+var a = 10;
+
+console.log(b); // ReferenceError
+let b = 20;</code></pre>
+        </div>
+      </div>
+
+      <!-- 14. Closures -->
+      <div class="chapter">
+        <button class="chapter-title">🔐 14. Closures</button>
+        <div class="chapter-content">
+          <p>
+            Inner function outer ke variables ko yaad rakhta hai, aur repeatedly
+            use kar sakta hai.
+          </p>
+          <pre><code>function outer(){
+  let count=0;
+  return function(){
+    count++;
+    console.log(count);
+  }
+}
+const counter = outer();
+counter();
+counter();</code></pre>
+        </div>
+      </div>
+
+      <!-- 15. this -->
+      <div class="chapter">
+        <button class="chapter-title">🎯 15. this Keyword</button>
+        <div class="chapter-content">
+          <p>this current object ko refer karta hai.</p>
+          <pre><code>const user = { name: "Rahul", greet(){ console.log(this.name); } };
+user.greet();</code></pre>
+        </div>
+      </div>
+
+      <!-- 16. Call/Apply/Bind -->
+      <div class="chapter">
+        <button class="chapter-title">16. Call / Apply / Bind</button>
+        <div class="chapter-content">
+          <p>
+            JS functions ka context change karne ke liye call, apply, bind use
+            hote hain.
+          </p>
+          <pre><code>function greet(city){
+  console.log(this.name + " from " + city);
+}
+const person={name:"Rahul"};
+greet.call(person,"Mumbai");
+greet.apply(person,["Delhi"]);
+const bound = greet.bind(person);
+bound("Kolkata");</code></pre>
+        </div>
+      </div>
+
+      <!-- 17. Promises -->
+      <div class="chapter">
+        <button class="chapter-title">⏳ 17. Promises</button>
+        <div class="chapter-content">
+          <p>
+            Promises future me value provide karte hain. resolve → success,
+            reject → error.
+          </p>
+          <pre><code>let promise = new Promise((resolve,reject)=>{
+  let success=true;
+  if(success) resolve("Done");
+  else reject("Error");
+});
+promise.then(res=>console.log(res)).catch(err=>console.log(err));</code></pre>
+        </div>
+      </div>
+
+      <!-- 18. Async / Await -->
+      <div class="chapter">
+        <button class="chapter-title">⚡ 18. async / await</button>
+        <div class="chapter-content">
+          <p>
+            Async / Await promises ko easily handle karne ke liye use hota hai.
+          </p>
+          <pre><code>async function fetchData(){
+  let response = await fetch('https://api.example.com');
+  let data = await response.json();
+  console.log(data);
+}</code></pre>
+        </div>
+      </div>
+
+      <!-- 19. Event Loop -->
+      <div class="chapter">
+        <button class="chapter-title">🔄 19. Event Loop</button>
+        <div class="chapter-content">
+          <p>
+            JS single-threaded hota hai, lekin asynchronous kaam event loop
+            handle karta hai.
+          </p>
+          <pre><code>console.log("Start");
+setTimeout(()=>console.log("Async"),0);
+console.log("End");
+// Output: Start, End, Async</code></pre>
+        </div>
+      </div>
+
+      <!-- 20. DOM Manipulation -->
+      <div class="chapter">
+        <button class="chapter-title">🌐 20. DOM Manipulation</button>
+        <div class="chapter-content">
+          <p>
+            JS se HTML elements ko control kar sakte hain. EventListener se
+            interaction add hota hai.
+          </p>
+          <pre><code>document.getElementById("btn").addEventListener("click",()=>{
+  alert("Clicked");
+});</code></pre>
+        </div>
+      </div>
+
+      <!-- 21. Error Handling -->
+      <div class="chapter">
+        <button class="chapter-title">🛑 21. Error Handling</button>
+        <div class="chapter-content">
+          <p>Errors handle karne ke liye try-catch use hota hai.</p>
+          <pre><code>try{
+  let x = y;
+}catch(err){
+  console.log("Error: " + err.message);
+}</code></pre>
+        </div>
+      </div>
+
+      <!-- 22. Modules -->
+      <div class="chapter">
+        <button class="chapter-title">📦 22. Modules</button>
+        <div class="chapter-content">
+          <p>
+            JS modules code ko modular bana dete hain. Export aur import use
+            hota hai.
+          </p>
+          <pre><code>// math.js
+export function add(a,b){ return a+b; }
+
+// main.js
+import { add } from './math.js';
+console.log(add(5,10));</code></pre>
+        </div>
+      </div>
+
+      <!-- 23. Project Ideas -->
+      <div class="chapter">
+        <button class="chapter-title">✅ 23. Project Ideas</button>
+        <div class="chapter-content">
+          <p>Practice ke liye projects bana sakte hain:</p>
+          <ul>
+            <li>Calculator</li>
+            <li>Todo App</li>
+            <li>Login System</li>
+            <li>REST API</li>
+            <li>CRUD Backend</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <p>🔥 JavaScript Notebook by Rahul | Basic to Advanced</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

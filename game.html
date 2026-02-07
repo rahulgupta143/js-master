@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JS Games Hub</title>
+    <link rel="stylesheet" href="games.css" />
+  </head>
+  <body>
+    <header>
+      <h1>🎮 JS Games Hub</h1>
+      <p>Play & Practice your skills!</p>
+      <nav>
+        <a href="index.html">Home</a> |
+        <a href="game.html">Games</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="game-selector">
+        <button onclick="showGame('catch')">Catch the Ball</button>
+        <button onclick="showGame('mole')">Whack-a-Mole</button>
+        <button onclick="showGame('guess')">Number Guess</button>
+        <button onclick="showGame('snake')">Snake Game</button>
+      </section>
+
+      <!-- Catch the Ball -->
+      <div id="catch" class="game-container">
+        <h2>🎯 Catch the Ball</h2>
+        <div class="score-time">
+          Score: <span id="catch-score">0</span> | Time:
+          <span id="catch-time">30</span>s
+        </div>
+        <div id="ball-game" class="game-board"></div>
+        <div id="catch-msg" class="game-msg"></div>
+      </div>
+
+      <!-- Whack-a-Mole -->
+      <div id="mole" class="game-container">
+        <h2>🔨 Whack-a-Mole</h2>
+        <div class="score-time">
+          Score: <span id="mole-score">0</span> | Time:
+          <span id="mole-time">30</span>s
+        </div>
+        <div id="mole-game" class="game-board mole-board"></div>
+        <div id="mole-msg" class="game-msg"></div>
+      </div>
+
+      <!-- Number Guess -->
+      <div id="guess" class="game-container">
+        <h2>🔢 Number Guess</h2>
+        <p>Guess a number between 1 and 50. You have 5 tries.</p>
+        <input type="number" id="guess-input" placeholder="Enter your guess" />
+        <button onclick="checkGuess()">Guess</button>
+
+        <p id="guess-message" class="game-msg"></p>
+      </div>
+
+      <!-- Snake Game -->
+      <div id="snake" class="game-container">
+        <h2>🐍 Snake Game</h2>
+        <div class="score-time">Score: <span id="snake-score">0</span></div>
+        <canvas
+          id="snake-canvas"
+          width="400"
+          height="400"
+          class="game-board"
+        ></canvas>
+        <div id="snake-msg" class="game-msg"></div>
+        <p>Use arrow keys to control the snake!</p>
+      </div>
+    </main>
+
+    <footer>
+      <p>🔥 JS Games Hub by Rahul</p>
+    </footer>
+
+    <script src="games.js"></script>
+  </body>
+</html>

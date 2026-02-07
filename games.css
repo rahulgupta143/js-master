@@ -1,0 +1,288 @@
+/* ===== GENERAL DARK THEME ===== */
+body {
+  font-family: "Segoe UI", sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #0a0f25;
+  color: #e0e7ff;
+  overflow-x: hidden;
+  transition: all 0.3s ease;
+}
+
+/* ===== HEADER & NAV ===== */
+header,
+footer {
+  background: #0f172a;
+  text-align: center;
+  padding: 20px 0;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+  position: relative;
+  z-index: 10;
+}
+header h1 {
+  margin: 5px 0;
+  color: #38bdf8;
+  font-size: 28px;
+  letter-spacing: 1px;
+  text-shadow: 0 0 5px #38bdf8;
+}
+header p {
+  margin: 0;
+  color: #94a3b8;
+  font-size: 14px;
+}
+nav a {
+  color: #38bdf8;
+  text-decoration: none;
+  margin: 0 12px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+nav a:hover {
+  color: #ff6f61;
+  transform: scale(1.1);
+  text-shadow: 0 0 8px #ff6f61;
+}
+
+/* ===== GAME SELECTOR ===== */
+.game-selector {
+  text-align: center;
+  margin: 25px 0;
+}
+.game-selector button {
+  padding: 12px 25px;
+  margin: 8px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #1e3a8a, #3b82f6);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
+  transition: all 0.3s ease;
+}
+.game-selector button:hover {
+  transform: translateY(-4px) scale(1.1);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.7);
+  background: linear-gradient(90deg, #4338ca, #60a5fa);
+  text-shadow: 0 0 5px #fff;
+}
+
+/* ===== GAME CONTAINER ===== */
+.game-container {
+  display: none;
+  max-width: 500px;
+  margin: 20px auto;
+  background: #1e293b;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.6);
+  padding: 20px;
+  position: relative;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+.game-container.show {
+  display: block;
+  animation: fadeIn 0.5s ease;
+}
+.game-container:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.7);
+}
+.game-container h2 {
+  color: #ff6f61;
+  margin-top: 0;
+  text-align: center;
+  text-shadow: 0 0 5px #ff6f61;
+}
+.score-time {
+  font-weight: 700;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+/* ===== GAME BOARD ===== */
+.game-board {
+  width: 100%;
+  height: 420px;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  border-radius: 14px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: inset 0 0 12px rgba(255, 255, 255, 0.05);
+}
+
+/* ===== BALL ===== */
+.ball {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #facc15, #f43f5e);
+  position: absolute;
+  cursor: pointer;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+  animation: bounce 2s infinite;
+}
+.ball:hover {
+  transform: scale(1.4) rotate(20deg);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.7);
+}
+@keyframes bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+/* ===== MOLE ===== */
+.mole-board {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 220px;
+}
+.mole-hole {
+  width: 70px;
+  height: 70px;
+  background: #334155;
+  position: relative;
+  border-radius: 14px;
+  box-shadow: inset 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+.mole {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(145deg, #8b5cf6, #a855f7);
+  border-radius: 50%;
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  cursor: pointer;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.6);
+  transition: transform 0.2s ease;
+  animation: molePop 1.5s infinite;
+}
+.mole:hover {
+  transform: scale(1.3);
+}
+@keyframes molePop {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+/* ===== NUMBER GUESS ===== */
+#guess input {
+  padding: 10px;
+  width: 160px;
+  margin-right: 12px;
+  border-radius: 10px;
+  border: 1px solid #555;
+  background: #0f172a;
+  color: #fff;
+  transition: all 0.3s ease;
+}
+#guess input:focus {
+  outline: none;
+  border-color: #38bdf8;
+  box-shadow: 0 0 10px #38bdf8;
+}
+#guess button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #1e3a8a, #3b82f6);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+#guess button:hover {
+  transform: translateY(-2px) scale(1.05);
+  background: linear-gradient(90deg, #4338ca, #60a5fa);
+}
+
+/* ===== SNAKE ===== */
+#snake-canvas {
+  background: linear-gradient(145deg, #0f172a, #1e293b);
+  border-radius: 14px;
+  display: block;
+  margin: 0 auto;
+  box-shadow:
+    inset 0 0 15px rgba(255, 255, 255, 0.05),
+    0 6px 15px rgba(0, 0, 0, 0.6);
+}
+
+/* ===== TOAST MESSAGES ===== */
+.game-msg {
+  margin-top: 12px;
+  font-weight: 700;
+  font-size: 16px;
+  color: #ff6f61;
+  text-align: center;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: all 0.3s ease;
+}
+.game-msg.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ===== ANIMATIONS ===== */
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .game-container {
+    max-width: 95%;
+    padding: 15px;
+  }
+  .game-board {
+    height: 350px;
+  }
+  .ball {
+    width: 40px;
+    height: 40px;
+  }
+  .mole {
+    width: 50px;
+    height: 50px;
+  }
+}
+@media (max-width: 480px) {
+  .game-board {
+    height: 300px;
+  }
+  .ball {
+    width: 35px;
+    height: 35px;
+  }
+  .mole {
+    width: 45px;
+    height: 45px;
+  }
+  #guess input {
+    width: 130px;
+  }
+}

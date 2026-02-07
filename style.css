@@ -1,0 +1,238 @@
+/* ===== RESET ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #0a0f2a, #111827);
+  color: #e5e7eb;
+  line-height: 1.6;
+  overflow-x: hidden;
+  transition: all 0.3s ease;
+}
+
+/* ===== BACKGROUND ANIMATION ===== */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(
+    circle,
+    rgba(56, 189, 248, 0.1) 1px,
+    transparent 1px
+  );
+  background-size: 50px 50px;
+  pointer-events: none;
+  z-index: 0;
+  animation: moveBackground 20s linear infinite;
+}
+
+@keyframes moveBackground {
+  0% {
+    background-position: 0 0;
+  }
+  100% {
+    background-position: 100px 100px;
+  }
+}
+
+/* ===== HEADER ===== */
+header {
+  text-align: center;
+  padding: 25px 15px;
+  background: linear-gradient(90deg, #0f172a, #111827);
+  border-bottom: 2px solid #1e293b;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+  position: relative;
+  z-index: 1;
+}
+header h1 {
+  color: #38bdf8;
+  font-size: 32px;
+  margin-bottom: 5px;
+  text-shadow: 1px 1px 6px #000;
+}
+header p {
+  color: #94a3b8;
+  font-size: 15px;
+}
+
+/* ===== NAVIGATION ===== */
+nav {
+  margin-top: 12px;
+}
+nav a {
+  color: #38bdf8;
+  text-decoration: none;
+  margin: 0 12px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+nav a:hover {
+  color: #ff6f61;
+  text-decoration: underline;
+  transform: scale(1.1);
+}
+
+/* ===== CONTAINER ===== */
+.container {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 15px;
+  position: relative;
+  z-index: 1;
+}
+
+/* ===== CHAPTER CARDS ===== */
+.chapter {
+  margin-bottom: 20px;
+  border-radius: 14px;
+  overflow: hidden;
+  background: linear-gradient(145deg, #111827, #1e293b);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.7);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+  position: relative;
+}
+.chapter:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.9);
+}
+
+/* ===== CHAPTER TITLE ===== */
+.chapter-title {
+  width: 100%;
+  padding: 20px 22px;
+  background: linear-gradient(90deg, #0f172a, #1e293b);
+  color: #38bdf8;
+  border: none;
+  text-align: left;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  position: relative;
+  transition:
+    background 0.3s ease,
+    color 0.3s ease;
+  border-left: 5px solid #38bdf8;
+  border-radius: 12px 12px 0 0;
+}
+.chapter-title::after {
+  content: "▼";
+  position: absolute;
+  right: 20px;
+  font-size: 18px;
+  transition: transform 0.3s ease;
+}
+.chapter-title.active::after {
+  transform: rotate(-180deg);
+}
+.chapter-title:hover {
+  color: #ff6f61;
+  border-left-color: #ff6f61;
+}
+
+/* ===== CHAPTER CONTENT ===== */
+.chapter-content {
+  display: none;
+  padding: 22px;
+  color: #cbd5e1;
+  animation: fadeIn 0.5s ease-in-out;
+  border-top: 1px solid #1e293b;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.chapter-content p {
+  margin-bottom: 16px;
+}
+pre {
+  background: #111827;
+  padding: 15px;
+  border-radius: 10px;
+  overflow-x: auto;
+  box-shadow: inset 0 0 6px rgba(255, 255, 255, 0.05);
+  border-left: 5px solid #38bdf8;
+  font-size: 14px;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+pre:hover {
+  transform: translateX(3px);
+  box-shadow: inset 0 0 10px rgba(56, 189, 248, 0.3);
+}
+
+/* ===== TOAST ALERT FOR GAME ===== */
+.toast {
+  position: fixed;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #111827;
+  color: #38bdf8;
+  padding: 15px 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.7);
+  opacity: 0;
+  pointer-events: none;
+  transition:
+    opacity 0.5s ease,
+    transform 0.5s ease;
+  z-index: 9999;
+}
+.toast.show {
+  opacity: 1;
+  transform: translateX(-50%) translateY(-10px);
+}
+
+/* ===== FOOTER ===== */
+footer {
+  text-align: center;
+  padding: 25px 15px;
+  font-size: 14px;
+  opacity: 0.9;
+  background: #111827;
+  border-top: 2px solid #1e293b;
+  margin-top: 50px;
+}
+
+/* ===== ANIMATIONS ===== */
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(-15px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .chapter-title {
+    font-size: 16px;
+    padding: 18px 20px;
+  }
+  pre {
+    font-size: 13px;
+    padding: 12px;
+  }
+}
+@media (max-width: 480px) {
+  .chapter-title {
+    font-size: 14px;
+    padding: 14px 16px;
+  }
+  pre {
+    font-size: 12px;
+    padding: 10px;
+  }
+}
